@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assessment Result</title>
+    <link rel="stylesheet" href="../css/result.css">
+    <script src="../js/menu.js"></script>
+</head>
+<body>
+    <div class="menu-button" id="menuButton">
+    ☰
+    </div>
+
+    <div class="sidebar" id="sidebar">
+
+    <a href="home.html">Home</a>
+
+    <a href="assessment.html">Assessment</a>
+
+    <a href="result.html">Result</a>
+
+    </div>
+    <div class="result-container">
+
+        <h1>Mental Health Assessment Result</h1>
+
+        <!-- Severity Result -->
+        <div class="result-box">
+            <h2>Severity Level</h2>
+            <p id="severityResult">Loading...</p>
+        </div>
+
+        <!-- Description -->
+        <div class="result-box">
+            <h2>Description</h2>
+            <p id="descriptionResult"></p>
+        </div>
+
+        <!-- Disclaimer -->
+        <div class="result-box small">
+            <p>
+                Hasil asesmen ini bukan diagnosis medis dan tidak menggantikan konsultasi dengan psikolog atau tenaga kesehatan profesional. Asesmen ini digunakan sebagai alat skrining awal untuk membantu memahami kondisi kesehatan mental Anda.
+            </p>
+        </div>
+
+        <!-- AI Chat Section (nanti kita isi next step) -->
+        <div class="ai-section">
+
+            <h2>AI Assistant</h2>
+
+            <div id="chatBox">
+                <!-- nanti AI chat masuk sini -->
+            </div>
+
+            <input type="text" id="userInput" placeholder="Ask something...">
+            <button id="sendBtn">Send</button>
+
+        </div>
+
+    </div>
+
+    <script src="../js/result.js"></script>
+
+</body>
+</html>
